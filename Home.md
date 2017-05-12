@@ -4,10 +4,12 @@ Here we describe a couple of datasets that can be used as extra datasets for the
 
 ## Open data 
 The Philippines have an open data portal: http://data.gov.ph/
-See e.g. http://data.gov.ph/catalogue/dataset/national-household-targeting-system-for-poverty-reduction which has a file with info about housing types.
 
 ## Rainfall data
 https://github.com/datamission/WFP/tree/master/Datasets/CHIRPS (thanks to https://github.com/adfi!)
+
+## Population data
+http://www.worldpop.org.uk/
 
 ## Altitude data
 http://vterrain.org/Elevation/global.html which points to http://www.viewfinderpanoramas.org/dem3.html
