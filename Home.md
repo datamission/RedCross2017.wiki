@@ -8,7 +8,7 @@ Red Cross has given us the following extra files
 * [Location of administrative area](https://github.com/datamission/RedCross2017/blob/master/Philippines_adm3_centroids.csv)
 
 ## Open data 
-The Philippines have an open data portal: http://data.gov.ph/
+The Philippines have an open data portal: http://data.gov.ph/. See also https://index.okfn.org/place/ph/ which points to open data from The Philippines on a range of subjects, from weather to procurement, and much more.
 
 ## Rainfall data
 https://github.com/datamission/WFP/tree/master/Datasets/CHIRPS (thanks to https://github.com/adfi!)
