@@ -5,6 +5,7 @@ Here we describe a couple of datasets that can be used as extra datasets for the
 ## Red Cross (extra data!)
 Red Cross has given us the following extra files
 *  [Typhoon characteristics](https://github.com/datamission/RedCross2017/blob/master/typhoon_characteristics.csv)
+* [Location of administrative area](https://github.com/datamission/RedCross2017/blob/master/Philippines_adm3_centroids.csv)
 
 ## Open data 
 The Philippines have an open data portal: http://data.gov.ph/
