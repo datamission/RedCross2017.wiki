@@ -14,7 +14,7 @@ The Philippines have an open data portal: http://data.gov.ph/. See also https://
 https://github.com/datamission/WFP/tree/master/Datasets/CHIRPS (thanks to https://github.com/adfi!)
 
 ## Population data
-http://www.worldpop.org.uk/
+http://www.worldpop.org.uk/. Data from the Philippines is available [here](http://www.worldpop.org.uk/data/summary/?contselect=Asia&countselect=Philippines&typeselect=Population).
 
 ## Altitude data
 http://vterrain.org/Elevation/global.html which points to http://www.viewfinderpanoramas.org/dem3.html
