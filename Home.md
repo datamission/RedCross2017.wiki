@@ -2,6 +2,10 @@ Welcome to the RedCross2017 wiki!
 
 Here we describe a couple of datasets that can be used as extra datasets for the Red Cross Hackathon. Just meant as a suggestion.
 
+## Red Cross (extra data!)
+Red Cross has given us the following extra files
+*  [Typhoon characteristics](https://github.com/datamission/RedCross2017/blob/master/typhoon_characteristics.csv)
+
 ## Open data 
 The Philippines have an open data portal: http://data.gov.ph/
 
